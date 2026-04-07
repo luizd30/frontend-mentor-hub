@@ -12,11 +12,15 @@ Repositório com minhas soluções dos desafios do Frontend Mentor, organizadas 
 
 #### Implementações
 
-* ⚛️ [React](https://fm-qr-code-component-oj6l.vercel.app/)
-* 🟡 Svelte: (em breve)
+* ⚛️ [React](https://github.com/luizd30/fm-qr-code-component/tree/main/react)
+* 🟡 [Svelte](https://github.com/luizd30/fm-qr-code-component/tree/main/svelte)
 * 🟢 Vue: (em breve)
-* 🔵 Solid: (em breve)
+* 🔵 [Solid](https://github.com/luizd30/fm-qr-code-component/tree/main/solid)
 
 #### Código
 
 * 📁 [Ver projeto](https://github.com/luizd30/fm-qr-code-component)
+
+#### Preview
+
+* 🔗 [Preview](https://fm-qr-code-component-oj6l.vercel.app/)
