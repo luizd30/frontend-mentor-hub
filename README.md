@@ -8,18 +8,18 @@ Repositório com minhas soluções dos desafios do Frontend Mentor, organizadas 
 
 ### QR Code Component
 
-* 🔗 Challenge: https://www.frontendmentor.io/challenges/qr-code-component-iux_sIO_H
+* 🔗 Challenge: [QR Code Component](https://www.frontendmentor.io/challenges/qr-code-component-iux_sIO_H)
 
 #### Implementações
 
-* ⚛️ [React](https://github.com/luizd30/fm-qr-code-component/tree/main/react)
-* 🟡 [Svelte](https://github.com/luizd30/fm-qr-code-component/tree/main/svelte)
-* 🟢 Vue: (em breve)
-* 🔵 [Solid](https://github.com/luizd30/fm-qr-code-component/tree/main/solid)
+* [React](https://github.com/luizd30/fm-qr-code-challenge/tree/main/react)
+* [Svelte](https://github.com/luizd30/fm-qr-code-challenge/tree/main/svelte)
+* [Solid](https://github.com/luizd30/fm-qr-code-challenge/tree/main/solid)
+* Vue - Em breve
 
 #### Código
 
-* 📁 [Ver projeto](https://github.com/luizd30/fm-qr-code-component)
+* 📁 [Ver projeto](https://github.com/luizd30/fm-qr-code-challenge.git)
 
 #### Preview
 
