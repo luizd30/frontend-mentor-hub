@@ -8,7 +8,7 @@ Repositório com minhas soluções dos desafios do Frontend Mentor, organizadas 
 
 ### QR Code Component
 
-* 🔗 Challenge: [QR Code Component](https://www.frontendmentor.io/challenges/qr-code-component-iux_sIO_H)
+* Challenge: [QR Code Component](https://www.frontendmentor.io/challenges/qr-code-component-iux_sIO_H)
 
 #### Implementações
 
@@ -19,8 +19,4 @@ Repositório com minhas soluções dos desafios do Frontend Mentor, organizadas 
 
 #### Código
 
-* 📁 [Ver projeto](https://github.com/luizd30/fm-qr-code-challenge.git)
-
-#### Preview
-
-* 🔗 [Preview](https://fm-qr-code-component-oj6l.vercel.app/)
+* [Ver projeto](https://github.com/luizd30/fm-qr-code-challenge.git)
