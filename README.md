@@ -15,8 +15,27 @@ Repositório com minhas soluções dos desafios do Frontend Mentor, organizadas 
 * [React](https://github.com/luizd30/fm-qr-code-challenge/tree/main/react)
 * [Svelte](https://github.com/luizd30/fm-qr-code-challenge/tree/main/svelte)
 * [Solid](https://github.com/luizd30/fm-qr-code-challenge/tree/main/solid)
-* Vue - Em breve
+* [Vue](https://github.com/luizd30/fm-qr-code-challenge/tree/main/vue)
 
 #### Código
 
 * [Ver projeto](https://github.com/luizd30/fm-qr-code-challenge.git)
+
+---
+
+## 🟡 Junior
+
+### Advice Generator App
+
+* Challenge: [Advice Generator](https://www.frontendmentor.io/challenges/advice-generator-app-QdUG-13db)
+
+#### Implementações
+
+* [React](https://github.com/luizd30/fm-advice-app-challenge/tree/main/react)
+* Svelte - Em breve
+* Solid - Em breve
+* Vue - Em breve
+
+#### Código
+
+* [Ver projeto](https://github.com/luizd30/fm-advice-app-challenge.git)
